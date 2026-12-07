@@ -1,9 +1,9 @@
 {
   "v": 1,
   "product": "totemsurf",
-  "issued": "2026-11-12T08:29:12Z",
+  "issued": "2026-12-07T20:00:02Z",
   "macos": {
-    "latest": "2.2.2",
+    "latest": "2.2.3",
     "minimum": "1.0.0"
   },
   "windows": {
