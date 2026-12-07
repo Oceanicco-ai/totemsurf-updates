@@ -1,13 +1,13 @@
 {
   "v": 1,
   "product": "totemsurf",
-  "issued": "2026-12-07T20:00:02Z",
+  "issued": "2026-12-07T21:12:29Z",
   "macos": {
     "latest": "2.2.3",
     "minimum": "1.0.0"
   },
   "windows": {
-    "latest": "2.2.2",
+    "latest": "2.2.3",
     "minimum": "1.0.0"
   },
   "graceDays": 3,
